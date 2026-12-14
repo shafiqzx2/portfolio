@@ -52,7 +52,7 @@ function page(){
       <span class="face"><img src="${ME.photo}" alt="${t('শফিকুল ইসলাম','Shafiqul Islam')}" onerror="this.parentNode.remove()"></span>
       <h1>${t('শফিকুল ইসলাম','Shafiqul Islam')}</h1>
     </div>
-    <small class="hint">${t('ছবিতে ট্যাপ করুন','Tap the photo')}</small>
+    <small class="hint">${t('hi','hi')}</small>
     <p class="role">${t('সিএসই গ্র্যাজুয়েট, সাউথইস্ট ইউনিভার্সিটি','CSE graduate, Southeast University')}</p>
     <p class="tagline">${t('প্রযুক্তিপ্রেমী, নতুন উদ্ভাবনের খোঁজে।','Tech enthusiast, always exploring innovation.')}</p>
     <div class="btns">${link(ME.cv, t('সিভি দেখুন','View CV'), 1)}<a class="btn" href="#contact">${t('যোগাযোগ','Contact me')}</a></div>
